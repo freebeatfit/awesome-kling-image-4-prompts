@@ -1,0 +1,35 @@
+name: Add a Kling Image 4.0 prompt
+description: Share a full prompt and the creator's original post.
+title: 'Add prompt: '
+body:
+  - type: input
+    id: original-post
+    attributes:
+      label: Creator’s original post
+      description: Link to the X post, article, or showcase featuring the Kling Image 4.0 output.
+      placeholder: https://x.com/creator/status/123456789
+    validations:
+      required: true
+  - type: textarea
+    id: prompt
+    attributes:
+      label: Full prompt
+      description: Paste the prompt exactly as the creator shared it. No promotional links.
+    validations:
+      required: true
+  - type: input
+    id: image-title
+    attributes:
+      label: Short English title
+      description: Describe what the viewer sees.
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Mode
+      options:
+        - text-to-image
+        - image-edit
+    validations:
+      required: true
