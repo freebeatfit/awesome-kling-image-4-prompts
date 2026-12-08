@@ -15,7 +15,7 @@ Kling Image 4.0 von Kuaishou erstellt und bearbeitet **native 2K-, 4K- und 8K-Bi
 |  | README | Ein Klick in Freebeat |
 | --- | --- | --- |
 | **Prompt** | Kopieren, einfügen, anpassen | Schon ausgefüllt, auf Erstellen klicken |
-| **Auflösung** | Limit jedes Anbieters prüfen | Natives **2K, 4K und 8K** im Web-Tool |
+| **Auflösung** | Limit jedes Anbieters prüfen | **2K und 4K** im Web-Tool |
 | **Modus** | Für Bearbeitungen das Tool wechseln | Text-zu-Bild und Bildbearbeitung an einem Ort |
 | **Format** | Selbst einstellen | 1:1 · 16:9 · 9:16 · 4:3 · 3:4 · 3:2 · 2:3 · 21:9 |
 | **Start** | Neues Konto bei jedem Tool | **Gratis-Credits bei Anmeldung** |

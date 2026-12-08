@@ -15,7 +15,7 @@ Kling Image 4.0 de Kuaishou genera y edita **imágenes nativas en 2K, 4K y 8K**,
 |  | README | Un clic en Freebeat |
 | --- | --- | --- |
 | **Prompt** | Copia, pega y ajusta | Ya rellenado, pulsa generar |
-| **Resolución** | Comprobar el límite de cada herramienta | **2K, 4K y 8K** nativos en la web |
+| **Resolución** | Comprobar el límite de cada herramienta | **2K y 4K** en la web |
 | **Modo** | Cambiar de app para editar | Texto a imagen y edición en un solo espacio |
 | **Proporción** | Ajustarla a mano | 1:1 · 16:9 · 9:16 · 4:3 · 3:4 · 3:2 · 2:3 · 21:9 |
 | **Inicio** | Cuenta nueva en cada herramienta | **Créditos gratis al registrarte** |

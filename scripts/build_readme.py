@@ -53,7 +53,7 @@ LABELS = {
         ("README", "One-click on Freebeat"),
         (
             ("Prompt", "Copy, paste, adjust", "Already filled in, click generate"),
-            ("Resolution", "Check each host's resolution cap", "Native **2K, 4K, and 8K** in one web tool"),
+            ("Resolution", "Check each host's resolution cap", "**2K and 4K** in one web tool"),
             ("Mode", "Switch tools for edits", "Text-to-image and image editing in one workspace"),
             ("Aspect ratio", "Set dimensions by hand", "1:1 · 16:9 · 9:16 · 4:3 · 3:4 · 3:2 · 2:3 · 21:9"),
             ("Start", "New account at every tool", "**Free credits on sign-up**"),
@@ -96,7 +96,7 @@ LABELS = {
         ("README", "Um clique no Freebeat"),
         (
             ("Prompt", "Copie, cole e ajuste", "Já preenchido, é só clicar em gerar"),
-            ("Resolução", "Conferir o limite de cada plataforma", "**2K, 4K e 8K** nativos na web"),
+            ("Resolução", "Conferir o limite de cada plataforma", "**2K e 4K** na web"),
             ("Modo", "Trocar de ferramenta para editar", "Texto para imagem e edição no mesmo espaço"),
             ("Proporção", "Configurar manualmente", "1:1 · 16:9 · 9:16 · 4:3 · 3:4 · 3:2 · 2:3 · 21:9"),
             ("Início", "Uma conta nova em cada ferramenta", "**Créditos grátis ao cadastrar**"),
@@ -139,7 +139,7 @@ LABELS = {
         ("README", "Un clic en Freebeat"),
         (
             ("Prompt", "Copia, pega y ajusta", "Ya rellenado, pulsa generar"),
-            ("Resolución", "Comprobar el límite de cada herramienta", "**2K, 4K y 8K** nativos en la web"),
+            ("Resolución", "Comprobar el límite de cada herramienta", "**2K y 4K** en la web"),
             ("Modo", "Cambiar de app para editar", "Texto a imagen y edición en un solo espacio"),
             ("Proporción", "Ajustarla a mano", "1:1 · 16:9 · 9:16 · 4:3 · 3:4 · 3:2 · 2:3 · 21:9"),
             ("Inicio", "Cuenta nueva en cada herramienta", "**Créditos gratis al registrarte**"),
@@ -182,7 +182,7 @@ LABELS = {
         ("README", "Freebeat でワンクリック"),
         (
             ("プロンプト", "コピーして貼り付け、微調整", "入力済み、生成を押すだけ"),
-            ("解像度", "サービスごとの上限を確認", "Web 上でネイティブ **2K / 4K / 8K**"),
+            ("解像度", "サービスごとの上限を確認", "Web 上で **2K / 4K**"),
             ("モード", "編集のたびにツールを切り替え", "テキスト生成と画像編集を 1 か所で"),
             ("アスペクト比", "手動で設定", "1:1 · 16:9 · 9:16 · 4:3 · 3:4 · 3:2 · 2:3 · 21:9"),
             ("始め方", "ツールごとにアカウント作成", "**登録時に無料クレジット付与**"),
@@ -225,7 +225,7 @@ LABELS = {
         ("README", "Freebeat에서 원클릭"),
         (
             ("프롬프트", "복사, 붙여넣기, 수정", "이미 입력됨, 생성만 클릭"),
-            ("해상도", "플랫폼별 해상도 제한 확인", "웹에서 네이티브 **2K·4K·8K** 지원"),
+            ("해상도", "플랫폼별 해상도 제한 확인", "웹에서 **2K·4K** 지원"),
             ("모드", "편집할 때마다 도구 전환", "텍스트 생성과 이미지 편집을 한 곳에서"),
             ("화면 비율", "직접 설정", "1:1 · 16:9 · 9:16 · 4:3 · 3:4 · 3:2 · 2:3 · 21:9"),
             ("시작", "도구마다 새 계정 만들기", "**가입 시 무료 크레딧 제공**"),
@@ -268,7 +268,7 @@ LABELS = {
         ("README", "Ein Klick in Freebeat"),
         (
             ("Prompt", "Kopieren, einfügen, anpassen", "Schon ausgefüllt, auf Erstellen klicken"),
-            ("Auflösung", "Limit jedes Anbieters prüfen", "Natives **2K, 4K und 8K** im Web-Tool"),
+            ("Auflösung", "Limit jedes Anbieters prüfen", "**2K und 4K** im Web-Tool"),
             ("Modus", "Für Bearbeitungen das Tool wechseln", "Text-zu-Bild und Bildbearbeitung an einem Ort"),
             ("Format", "Selbst einstellen", "1:1 · 16:9 · 9:16 · 4:3 · 3:4 · 3:2 · 2:3 · 21:9"),
             ("Start", "Neues Konto bei jedem Tool", "**Gratis-Credits bei Anmeldung**"),
@@ -311,7 +311,7 @@ LABELS = {
         ("README", "Un clic sur Freebeat"),
         (
             ("Prompt", "Copiez, collez, ajustez", "Déjà rempli, cliquez sur générer"),
-            ("Résolution", "Vérifier le plafond de chaque hôte", "**2K, 4K et 8K** natifs dans le navigateur"),
+            ("Résolution", "Vérifier le plafond de chaque hôte", "**2K et 4K** dans le navigateur"),
             ("Mode", "Changer d'outil pour retoucher", "Texte vers image et retouche au même endroit"),
             ("Format", "Régler les dimensions à la main", "1:1 · 16:9 · 9:16 · 4:3 · 3:4 · 3:2 · 2:3 · 21:9"),
             ("Départ", "Un nouveau compte sur chaque outil", "**Crédits gratuits à l'inscription**"),
@@ -354,7 +354,7 @@ LABELS = {
         ("README", "在 Freebeat 一键生成"),
         (
             ("提示词", "复制、粘贴、自己调", "已填好，直接点生成"),
-            ("分辨率", "逐个平台查清晰度上限", "网页工具直出原生 **2K / 4K / 8K**"),
+            ("分辨率", "逐个平台查清晰度上限", "网页工具直出 **2K / 4K**"),
             ("模式", "修图与生图来回切工具", "文生图与图像编辑同界面完成"),
             ("画幅比例", "手动设置尺寸", "1:1 · 16:9 · 9:16 · 4:3 · 3:4 · 3:2 · 2:3 · 21:9"),
             ("上手", "每个工具都要重新注册", "**注册即赠免费积分**"),

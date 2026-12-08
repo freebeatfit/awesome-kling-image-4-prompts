@@ -15,7 +15,7 @@ Kling Image 4.0 de Kuaishou génère et retouche des **images natives en 2K, 4K 
 |  | README | Un clic sur Freebeat |
 | --- | --- | --- |
 | **Prompt** | Copiez, collez, ajustez | Déjà rempli, cliquez sur générer |
-| **Résolution** | Vérifier le plafond de chaque hôte | **2K, 4K et 8K** natifs dans le navigateur |
+| **Résolution** | Vérifier le plafond de chaque hôte | **2K et 4K** dans le navigateur |
 | **Mode** | Changer d'outil pour retoucher | Texte vers image et retouche au même endroit |
 | **Format** | Régler les dimensions à la main | 1:1 · 16:9 · 9:16 · 4:3 · 3:4 · 3:2 · 2:3 · 21:9 |
 | **Départ** | Un nouveau compte sur chaque outil | **Crédits gratuits à l'inscription** |

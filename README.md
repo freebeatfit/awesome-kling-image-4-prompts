@@ -15,7 +15,7 @@ Kling Image 4.0 by Kuaishou generates and edits **native 2K, 4K, and 8K images**
 |  | README | One-click on Freebeat |
 | --- | --- | --- |
 | **Prompt** | Copy, paste, adjust | Already filled in, click generate |
-| **Resolution** | Check each host's resolution cap | Native **2K, 4K, and 8K** in one web tool |
+| **Resolution** | Check each host's resolution cap | **2K and 4K** in one web tool |
 | **Mode** | Switch tools for edits | Text-to-image and image editing in one workspace |
 | **Aspect ratio** | Set dimensions by hand | 1:1 · 16:9 · 9:16 · 4:3 · 3:4 · 3:2 · 2:3 · 21:9 |
 | **Start** | New account at every tool | **Free credits on sign-up** |
